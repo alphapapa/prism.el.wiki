@@ -1,4 +1,4 @@
-# [Catppucin](https://github.com/catppuccin/emacs)
+* [[https://github.com/catppuccin/emacs][Catppucin]]
 
 Users of this theme can set their colors using the =catppuccin-get-color= function, as noted on the example below:
 
